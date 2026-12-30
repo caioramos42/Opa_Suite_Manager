@@ -6,7 +6,7 @@ import (
 	"runtime"
 	"strings"
 
-	"opa-gerenciator-go/context/request"
+	"github.com/caioramos42/Opa_Suite_Manager/context/request"
 )
 
 type baseContext struct {

@@ -2,8 +2,8 @@ package table_context
 
 import (
 	"context"
-	"opa-gerenciator-go/context/request"
-	"opa-gerenciator-go/models/departamentos"
+	"github.com/caioramos42/Opa_Suite_Manager/context/request"
+	"github.com/caioramos42/Opa_Suite_Manager/models/departamentos"
 )
 
 type DepartamentosContext struct{ baseContext }

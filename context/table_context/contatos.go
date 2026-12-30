@@ -3,8 +3,8 @@ package table_context
 import (
 	"context"
 	"fmt"
-	"opa-gerenciator-go/context/request"
-	"opa-gerenciator-go/models/contatos"
+	"github.com/caioramos42/Opa_Suite_Manager/context/request"
+	"github.com/caioramos42/Opa_Suite_Manager/models/contatos"
 )
 
 type ContatosContext struct{ baseContext }
