@@ -1,0 +1,6 @@
+.env
+*.json
+.env*
+main.go
+/.gocache
+/Opa_Suite_Project/
